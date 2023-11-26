@@ -29,6 +29,7 @@ In general, VIS is used to design graphical interfaces for user interaction, whi
 When it comes to displaying simple values like temperature readings or messages, using JSON provides a straightforward approach. JSON is well-suited for organizing and exchanging such data in a machine-readable format. It's efficient for storing and transmitting basic data points between different systems or applications.
 
 ![image](https://github.com/DrozmotiX/iobroker.open-epaper-link/assets/3323812/5bf08c47-5305-4d7d-a937-4104d3f79f86)
+
 (https://github.com/jjwbruijn/OpenEPaperLink/wiki/Json-template)
 
 On the other hand, if you aim to present this information graphically or in a more visually engaging manner, VIS becomes valuable. VIS allows the creation of user-friendly interfaces, enabling you to display these values using widgets, charts, or graphical elements. This is particularly beneficial when you want users to interact with and interpret data more intuitively, making it ideal for graphical representation and user interface design.
