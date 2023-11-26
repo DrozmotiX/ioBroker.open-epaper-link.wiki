@@ -13,3 +13,21 @@ WebSocket provides a bidirectional, full-duplex communication channel over a sin
 On the other hand, MQTT (Message Queuing Telemetry Transport) is a lightweight, publish-subscribe messaging protocol ideal for IoT (Internet of Things) and sensor networks. MQTT follows a pub/sub model, where devices publish messages to specific topics, and subscribers receive messages from topics they're interested in. It's efficient in low-bandwidth, high-latency, or unreliable networks and is commonly used in scenarios like remote monitoring, telemetry, or connecting various IoT devices.
 
 In summary, WebSocket focuses on real-time bidirectional communication for web applications, while MQTT is optimized for efficient messaging and data exchange among IoT devices in resource-constrained environments.
+
+## Should I use iobroker VIS oder json?
+
+VIS and JSON serve different purposes within ioBroker, depending on the requirements and the nature of representation:
+
+VIS (Visualisation): VIS is ideal for creating visual user interfaces to graphically represent data and control elements. It's particularly suitable for designing dashboards, visualizing sensor data, device control, and user interaction in smart home environments.
+
+![image](https://github.com/DrozmotiX/iobroker.open-epaper-link/assets/3323812/edf8a53b-3276-49eb-b435-60112f731554)
+
+JSON (JavaScript Object Notation): JSON is commonly used for storing and exchanging data in a machine-readable format. In ioBroker, JSON is used for configuration files, scripting control, data organization, and communication between different adapters.
+
+In general, VIS is used to design graphical interfaces for user interaction, while JSON is utilized for data organization and exchange in a structured form. When creating user interfaces and visually representing information, VIS is the preferred choice. However, when organizing data structures or exchanging data between different systems, JSON serves as the suitable solution.
+
+When it comes to displaying simple values like temperature readings or messages, using JSON provides a straightforward approach. JSON is well-suited for organizing and exchanging such data in a machine-readable format. It's efficient for storing and transmitting basic data points between different systems or applications.
+
+On the other hand, if you aim to present this information graphically or in a more visually engaging manner, VIS becomes valuable. VIS allows the creation of user-friendly interfaces, enabling you to display these values using widgets, charts, or graphical elements. This is particularly beneficial when you want users to interact with and interpret data more intuitively, making it ideal for graphical representation and user interface design.
+
+In summary, JSON serves well for managing simple data points or messages, while VIS is advantageous for creating graphical representations and user interfaces for a more engaging user experience, especially when dealing with visualizing data like temperature trends or message logs.
