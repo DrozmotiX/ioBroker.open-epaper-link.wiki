@@ -31,3 +31,6 @@ When it comes to displaying simple values like temperature readings or messages,
 On the other hand, if you aim to present this information graphically or in a more visually engaging manner, VIS becomes valuable. VIS allows the creation of user-friendly interfaces, enabling you to display these values using widgets, charts, or graphical elements. This is particularly beneficial when you want users to interact with and interpret data more intuitively, making it ideal for graphical representation and user interface design.
 
 In summary, JSON serves well for managing simple data points or messages, while VIS is advantageous for creating graphical representations and user interfaces for a more engaging user experience, especially when dealing with visualizing data like temperature trends or message logs.
+
+**
+Regardless of your preference, both options are feasible using the adapter. Whether you choose to visualize data through screenshots using Puppeteer or handle and exchange data in JSON format, the adapter supports both functionalities. It offers the flexibility to accommodate different methods based on your specific needs. Whether you opt for graphical representation through Puppeteer screenshots or manage data exchange using JSON, the adapter facilitates both approaches seamlessly.**
