@@ -4,6 +4,10 @@
 
 Yes, you definitely need the Access Point. The adapter solely establishes the connection to the OEPL Access Point, and communication between the display and iobroker always occurs through this Access Point. It's crucial for transmitting information between the iobroker system and the display via the OEPL Access Point.
 
+## Why can't I use my existing Zigbee stick with iobroker?
+
+The displays based on the ZBS243 chip aren't compatible with the standard Zigbee gateway because they utilize a different protocol and firmware compared to most Zigbee devices. The protocol and firmware are proprietary and not publicly accessible, hence they can't easily communicate with a different gateway. To control the displays, one needs a dedicated access point that understands the protocol and firmware, interacting with the ZBS243 chip. The access point might be based on an ESP32 microcontroller, also employing a ZBS243 chip as a radio module. Using a specific device called ZBS_Flasher, it's possible to overwrite the ZBS243 chip's firmware and install an alternative firmware and protocol reverse-engineered by some developers. One of these projects is OpenEPaperLink, enabling fast, low-power, low-latency communication between the displays and the access point. It also supports various display types like 4.2-inch, 2.9-inch, and 1.54-inch displays, including segmented displays. More information and guidelines can be found on the project's GitHub page."
+
 ## Why not using mqtt instead of websocket?
 
 WebSocket and MQTT are both protocols used for communication but serve different purposes.
